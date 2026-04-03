@@ -102,7 +102,7 @@ All responses conform to a strict interface:
 ![Admin Menu](./assets/admin%20menu.png)
 ![Admin Tables](./assets/admin%20tabels.png)
 ![Waiter POS](./assets/waiter%20pos.png)
-![Kitchen Display System](./assets/staffPage.jpg.png)
+![Kitchen Display System](./assets/staffPage.jpg)
 
 
 
