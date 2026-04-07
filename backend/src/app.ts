@@ -1,6 +1,7 @@
 import express from 'express';
 import helmet from 'helmet';
 import cors from 'cors';
+import morgan from 'morgan';
 import rateLimit from 'express-rate-limit';
 import dotenv from 'dotenv';
 
@@ -16,6 +17,9 @@ import { errorHandler, notFound } from './middleware/errorHandler';
 dotenv.config();
 
 const app = express();
+
+// Request logging
+app.use(morgan(process.env.NODE_ENV === 'production' ? 'combined' : 'dev'));
 
 // Security Middleware
 app.use(helmet());

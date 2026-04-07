@@ -24,8 +24,12 @@ async function startServer(): Promise<void> {
     }
 
     app.listen(PORT, () => {
-      console.log(`🚀 Server running on http://localhost:${PORT}`);
-      console.log(`📋 Environment: ${process.env.NODE_ENV ?? 'development'}`);
+      if (process.env.NODE_ENV !== 'production') {
+        console.log(`🚀 Server running on http://localhost:${PORT}`);
+        console.log(`📋 Environment: ${process.env.NODE_ENV ?? 'development'}`);
+      } else {
+        console.log(`🚀 Server running on port ${PORT} in production mode`);
+      }
     });
   } catch (error) {
     console.error('❌ Failed to start server:', error);
